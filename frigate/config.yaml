@@ -58,7 +58,7 @@ go2rtc:
       - ffmpeg:reolink1_live#input=rtsp/udp#audio=copy#audio=opus
     reolink1_detect:
       - ffmpeg:reolink1_live
-    
+
     reolink2_record:
       - rtsp://{FRIGATE_REOLINK2_USER}:{FRIGATE_REOLINK2_PASSWORD}@{FRIGATE_REOLINK2_IP}/Preview_01_main
       - ffmpeg:reolink2_record#input=rtsp/tcp#audio=opus
@@ -87,8 +87,12 @@ cameras:
       streams:
         reolink1_record: reolink1_record
     motion:
-      mask: 0.384,0.015,0.6,0.015,0.601,0.071,0.386,0.068
+      mask:
 
+        motion_mask_1:
+          friendly_name: Motion Mask 1
+          enabled: true
+          coordinates: 0.384,0.015,0.6,0.015,0.601,0.071,0.386,0.068
   reolink2:
     enabled: false
     ffmpeg:
@@ -105,5 +109,9 @@ cameras:
       streams:
         reolink2_record: reolink2_record
     motion:
-      mask: 0.389,0.015,0.599,0.015,0.599,0.064,0.39,0.066
-version: 0.17-0
+      mask:
+        motion_mask_1:
+          friendly_name: Motion Mask 1
+          enabled: true
+          coordinates: 0.389,0.015,0.599,0.015,0.599,0.064,0.39,0.066
+version: 0.18-0
