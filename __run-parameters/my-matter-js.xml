@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>matter-js</Name>
+  <Repository>ghcr.io/matter-js/matterjs-server:stable</Repository>
+  <Registry/>
+  <Network>host</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support/>
+  <Project/>
+  <ReadMe/>
+  <Overview>--security-opt apparmor:unconfined --restart unless-stopped</Overview>
+  <Category/>
+  <WebUI/>
+  <TemplateURL/>
+  <Icon>https://raw.githubusercontent.com/digiblur/unraid-docker-templates/master/images/matter-icon.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled>1776537149</DateInstalled>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <Config Name="MatterData" Target="/data/" Default="/mnt/user/appdata/python-matter-server/" Mode="rw" Description="" Type="Path" Display="always" Required="false" Mask="false">/mnt/user/appdata/matterjs-server/</Config>
+  <Config Name="/run/dbus" Target="/run/dbus" Default="/run/dbus" Mode="ro" Description="" Type="Path" Display="always" Required="false" Mask="false">/run/dbus</Config>
+  <TailscaleStateDir/>
+</Container>

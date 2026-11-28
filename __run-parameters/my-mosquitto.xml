@@ -5,13 +5,15 @@
   <Registry>https://hub.docker.com/r/cmccambridge/mosquitto-unraid/</Registry>
   <Network>traefik-net</Network>
   <MyIP/>
+  <MyMAC/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
   <Support>https://github.com/cmccambridge/mosquitto-unraid/issues</Support>
   <Project>https://mosquitto.org</Project>
-  <Overview>This container is a minimal port of the official Eclipse Mosquitto Docker container with minor tweaks to work more conveniently in unRAID.&#xD;
-Configuration&#xD;
-To set up paths and ports, see the descriptions in the unRAID docker settings page.&#xD;
+  <ReadMe/>
+  <Overview>This container is a minimal port of the official Eclipse Mosquitto Docker container with minor tweaks to work more conveniently in unRAID.&#13;
+Configuration&#13;
+To set up paths and ports, see the descriptions in the unRAID docker settings page.&#13;
 To further control mosquitto configuration, place a mosquitto.conf file in the config path, or start the container one time and it will write a template mosquitto.conf.example file to the config path for you to copy and edit. For further details, refer to the full README at https://github.com/cmccambridge/mosquitto-unraid/blob/master/README.md</Overview>
   <Category>HomeAutomation:</Category>
   <WebUI/>
@@ -20,7 +22,7 @@ To further control mosquitto configuration, place a mosquitto.conf file in the c
   <ExtraParams>--expose 1883 --entrypoint /mosquitto.sh --env-file /mnt/user/appdata/__shared/env-files/mosquitto.env --label-file /mnt/user/appdata/__shared/label-files/mosquitto</ExtraParams>
   <PostArgs/>
   <CPUset/>
-  <DateInstalled>1766680632</DateInstalled>
+  <DateInstalled>1795032710</DateInstalled>
   <DonateText/>
   <DonateLink/>
   <Requires/>
